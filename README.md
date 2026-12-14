@@ -113,7 +113,7 @@ This role is tested against Debian 11, 12, and 13, and Ubuntu 22.04, 24.04, and 
   - Required: no
 - `apt_preferences`
   - Default: `[]`
-  - Description: Apt pinning preferences to manage.
+  - Description: Apt pinning preferences to manage, with one or multiple rules per file.
   - Type: list of 'dict'
   - Required: no
 - `apt_remount_filesystems`
@@ -255,6 +255,14 @@ None.
         package: perl
         pin: "version 5.20*"
         priority: 1001
+      - file: vim
+        preferences:
+          - package: vim
+            pin: "version 2:9.0*"
+            priority: 1001
+          - package: vim
+            pin: "version 2:9.2*"
+            priority: -1
     apt_unattended_upgrades_notify_error_only: false
     apt_remove_recommends: true
     apt_remove_suggests: true

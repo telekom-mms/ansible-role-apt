@@ -162,4 +162,12 @@ apt_aptitude_solution_cost: []
 #     package: perl
 #     pin: "version 5.20*"
 #     priority: 1001
+#   - file: vim
+#     preferences:
+#       - package: vim
+#         pin: "version 2:9.0*"
+#         priority: 1001
+#       - package: vim
+#         pin: "version 2:9.2*"
+#         priority: -1
 apt_preferences: []

@@ -1,5 +1,7 @@
 # {{ ansible_managed }}
+{% for preference in item.preferences | default([item]) %}
 
-Package: {{ item.package | default('*') }}
-Pin: {{ item.pin }}
-Pin-Priority: {{ item.priority }}
+Package: {{ preference.package | default('*') }}
+Pin: {{ preference.pin }}
+Pin-Priority: {{ preference.priority }}
+{% endfor %}
