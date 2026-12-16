@@ -6,6 +6,11 @@
       ansible.builtin.apt:
         update_cache: true
 
+    - name: Update ca-certificates before the role holds it
+      ansible.builtin.apt:
+        name: ca-certificates
+        state: latest
+
     - name: Install python3-debian package
       ansible.builtin.apt:
         name: python3-debian

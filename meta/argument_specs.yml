@@ -223,4 +223,4 @@ argument_specs:
         default: []
         type: list
         elements: dict
-        description: Apt pinning preferences to manage.
+        description: Apt pinning preferences to manage, with one or multiple rules per file.
